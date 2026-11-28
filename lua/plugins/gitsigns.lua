@@ -16,5 +16,7 @@ return {
       topdelete = { text = '‾' },
       changedelete = { text = '~' },
     },
+    signcolumn = false,
+    numhl = true
   },
 }

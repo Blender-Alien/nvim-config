@@ -1,4 +1,4 @@
-vim.wo.number = true
+vim.wo.number = false
 vim.o.clipboard = "unnamedplus"
 vim.o.wrap = false
 vim.o.mouse = ""
