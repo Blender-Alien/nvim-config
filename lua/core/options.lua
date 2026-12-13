@@ -17,7 +17,7 @@ vim.wo.number = false
 
 
 vim.diagnostic.config({
-    virtual_text = false,
+    virtual_text = true,
     signs = false,
-    underline = true, -- This still leaves a mark, without being annoying
+    underline = true,
 })

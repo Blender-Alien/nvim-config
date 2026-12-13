@@ -15,7 +15,7 @@ vim.opt.rtp:prepend(lazypath)
 
 require ('lazy').setup({
     require "plugins.telescope",
-    require "plugins.lualine",
+--  require "plugins.lualine",
     require "plugins.gitsigns",
     require "plugins.indent-signs",
     require "plugins.misc",
