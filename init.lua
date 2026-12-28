@@ -15,7 +15,6 @@ vim.opt.rtp:prepend(lazypath)
 
 require ('lazy').setup({
     require "plugins.telescope",
---  require "plugins.lualine",
     require "plugins.gitsigns",
     require "plugins.indent-signs",
     require "plugins.misc",
@@ -24,15 +23,7 @@ require ('lazy').setup({
     require "plugins.lsp"
 })
 
-vim.cmd.hi "CmpMenuSel guibg=#3b3b3b"
-
-vim.api.nvim_set_hl(0, 'Normal', { bg = '#03241A'})
-vim.api.nvim_set_hl(0, 'NormalFloat', { link = 'Normal'})
-
 vim.opt.guicursor = "i-c:block-Cursor"
 vim.opt.guicursor = "r:hor20-Cursor"
 
-vim.api.nvim_set_hl(0, 'TelescopeNormal', { bg = '#03241A'})
-vim.api.nvim_set_hl(0, 'TelescopeBorder', { bg = '#03241A'})
-vim.api.nvim_set_hl(0, 'TelescopePromptNormal', { bg = '#03241A'})
-vim.api.nvim_set_hl(0, 'TelescopePromptNormal', { bg = '#03241A'})
+require "plugins.colortheme"

@@ -1,6 +1,9 @@
 -- Standalone plugins with less than 10 lines of config go here
 return {
   {
+     'tpope/vim-fugitive'
+  },
+  {
     'windwp/nvim-autopairs',
     event = 'InsertEnter',
     config = true,
