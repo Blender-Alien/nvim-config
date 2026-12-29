@@ -25,3 +25,6 @@ vim.keymap.set('n', '<C-w>', '<C-w>+', opts)
 vim.keymap.set('n', '<leader>se', '<C-w>=', opts) -- Equalize size
 
 vim.keymap.set('n', '<leader>e', ':close<CR>', opts) -- Close Split
+
+
+vim.keymap.set('t', '<Esc>', '<C-\\><C-n>', opts) -- Exit out of terminal input mode
